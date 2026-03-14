@@ -1,20 +1,24 @@
 {
   "name": "sass",
   "version": "1.0.0",
-  "description": "",
+  "description": "A learning project demonstrating Grunt task automation with Sass compilation and file concatenation",
   "main": "index.js",
   "dependencies": {
     "grunt": "^1.0.4",
     "grunt-sass": "^3.0.2"
   },
   "devDependencies": {
+    "eslint": "^8.0.0",
     "grunt-contrib-concat": "^1.0.1",
     "grunt-contrib-sass": "^1.0.0",
     "grunt-contrib-watch": "^1.1.0",
+    "mocha": "^10.0.0",
     "node-sass": "^4.12.0"
   },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "mocha",
+    "lint": "eslint Gruntfile.js grunt/**/*.js test/**/*.js",
+    "lint:fix": "eslint --fix Gruntfile.js grunt/**/*.js test/**/*.js"
   },
   "repository": {
     "type": "git",
