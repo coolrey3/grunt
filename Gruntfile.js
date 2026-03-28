@@ -12,17 +12,17 @@ module.exports = function(grunt) {
         dest: 'build/CSS/Styles.css',
       },
 
-      },
+    },
     watch: {
-        js: {
-          files: ['./grunt/JS/**/*.js'],
-          tasks: ['concat:js'],
-        },
-        css: {
-          files: ['./grunt/CSS/**/*.css'],
-          tasks: ['concat:css'],
-          },
-  }});
+      js: {
+        files: ['./grunt/JS/**/*.js'],
+        tasks: ['concat:js'],
+      },
+      css: {
+        files: ['./grunt/CSS/**/*.css'],
+        tasks: ['concat:css'],
+      },
+    }});
 
   grunt.loadNpmTasks('grunt-contrib-concat');
   grunt.loadNpmTasks('grunt-contrib-watch');
