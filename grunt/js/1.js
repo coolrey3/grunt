@@ -1,2 +1,2 @@
 // test 1
-var a = 12
+var _a = 12;
