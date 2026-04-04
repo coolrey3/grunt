@@ -1,2 +1,3 @@
 // test 1
-var a = 12
+// eslint-disable-next-line no-unused-vars
+var a = 12;
